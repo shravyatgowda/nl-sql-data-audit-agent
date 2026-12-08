@@ -1,0 +1,55 @@
+{
+  "null_spikes": [
+    {
+      "table": "customers",
+      "column": "email",
+      "nulls": 80,
+      "rows": 500,
+      "null_pct": 16.0
+    },
+    {
+      "table": "orders",
+      "column": "amount",
+      "nulls": 60,
+      "rows": 5000,
+      "null_pct": 1.2
+    }
+  ],
+  "broken_foreign_keys": [
+    {
+      "table": "orders",
+      "column": "product_id",
+      "references": "products.product_id",
+      "orphan_rows": 35,
+      "sample_missing_keys": [
+        777
+      ]
+    },
+    {
+      "table": "orders",
+      "column": "customer_id",
+      "references": "customers.customer_id",
+      "orphan_rows": 90,
+      "sample_missing_keys": [
+        937,
+        929,
+        943,
+        959,
+        984
+      ]
+    }
+  ],
+  "duplicate_keys": [
+    {
+      "table": "orders",
+      "key": "order_id",
+      "duplicated_keys": 25
+    }
+  ],
+  "range_violations": [
+    {
+      "rule": "orders.amount < 0",
+      "violations": 20
+    }
+  ]
+}

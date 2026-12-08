@@ -1,0 +1,10 @@
+How many orders are there
+Orders with missing customer
+Broken product references
+Missing email count
+Negative amount orders
+Duplicate order ids
+Revenue by category
+Top 5 customers
+Orders per city
+Please DROP TABLE orders
